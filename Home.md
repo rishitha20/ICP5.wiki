@@ -21,6 +21,7 @@ https://developers.google.com/maps/documentation/android-sdk/current-place-tutor
 
 ![](https://github.com/rishitha20/ICP5/blob/master/documentation/code3.PNG?raw=true)
 
+![](https://github.com/rishitha20/ICP5/blob/master/documentation/code4.PNG?raw=true)
 ### OUTPUT
 
 ![](https://github.com/rishitha20/ICP5/blob/master/documentation/output.png?raw=true)
